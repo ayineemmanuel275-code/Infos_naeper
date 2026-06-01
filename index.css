@@ -1,0 +1,236 @@
+
+
+body{
+
+    margin: 0;
+    font-family: Arial;
+    background: #f4f4f4;
+    color: #333;
+}
+
+/* HEADER */
+header{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #111827;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    box-sizing: border-box;
+    z-index: 1000;
+}
+
+.logo{
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav{
+    display: flex;
+    gap: 25px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: #60a5fa;
+}
+
+/* HERO SECTION */
+.hero{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 100px 50px;
+    background: linear-gradient(to right, #1e3a8a, #2563eb);
+    color: white;
+    flex-wrap: wrap;
+}
+
+.hero-text{
+    max-width: 500px;
+}
+
+.hero-text h1{
+    font-size: 50px;
+}
+
+
+.hero-text h2{
+    font-size: 30px;
+    margin-top: -10px;
+}
+
+.hero-text p{
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.hero-text button{
+    background: white;
+    color: #2563eb;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.hero-image img{
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid white;
+}
+
+/* SECTIONS */
+
+section{
+    padding: 70px 40px;
+}
+
+section h2{
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+/* A PROPOS */
+.apropos p{
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* COMPETENCES */
+
+.cartes{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.carte{
+    background: white;
+    width: 250px;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0px 0px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.carte:hover{
+    transform: translateY(-10px);
+}
+
+.carte i{
+    font-size: 50px;
+    color: #2563eb;
+}
+
+/* PROJETS */
+
+.liste-projets{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.projet{
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    width: 300px;
+    box-shadow: 0px 0px 15px rgba(0,0,0,0.1);
+}
+
+.projet img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.projet h3{
+    padding: 20px;
+    text-align: center;
+}
+
+/* CONTACT */
+
+.contact form{
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact input,
+.contact textarea{
+    padding: 15px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+
+.contact textarea{
+    height: 150px;
+}
+
+.contact button{
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* FOOTER */
+
+footer{
+    background: #111827;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 768px){
+
+    header{
+        flex-direction: column;
+        gap: 15px;
+    }
+    .hero{
+        text-align: center;
+    }
+
+    .hero-text h1{
+        font-size: 35px;
+    }
+
+    .hero-image img{
+        width: 250px;
+        height: 250px;
+    }
+}
